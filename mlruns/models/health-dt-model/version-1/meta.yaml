@@ -1,0 +1,15 @@
+creation_timestamp: 1764637743731
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1764637743731
+model_id: m-eb5d98ed0e9c4a2cbf9deb0a0654cb0f
+name: health-dt-model
+run_id: d9635df2dea849ae91b1b2f4f7ea5f3e
+run_link: null
+source: models:/m-eb5d98ed0e9c4a2cbf9deb0a0654cb0f
+status: READY
+status_message: null
+storage_location: file:///Users/ananyaasthana/Desktop/Study/MLOps/Labs/Lab%206/mlruns/926135210178640617/models/m-eb5d98ed0e9c4a2cbf9deb0a0654cb0f/artifacts
+user_id: null
+version: 1

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/ananyaasthana/Desktop/Study/MLOps/Labs/Lab%206/mlruns/926135210178640617/d9635df2dea849ae91b1b2f4f7ea5f3e/artifacts
+end_time: 1764637743735
+entry_point_name: ''
+experiment_id: '926135210178640617'
+lifecycle_stage: active
+run_id: d9635df2dea849ae91b1b2f4f7ea5f3e
+run_name: nervous-squirrel-277
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764637742092
+status: 3
+tags: []
+user_id: ananyaasthana

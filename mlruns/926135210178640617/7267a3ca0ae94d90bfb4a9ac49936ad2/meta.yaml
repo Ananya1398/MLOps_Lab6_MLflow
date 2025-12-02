@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/ananyaasthana/Desktop/Study/MLOps/Labs/Lab%206/mlruns/926135210178640617/7267a3ca0ae94d90bfb4a9ac49936ad2/artifacts
+end_time: 1764637765782
+entry_point_name: ''
+experiment_id: '926135210178640617'
+lifecycle_stage: active
+run_id: 7267a3ca0ae94d90bfb4a9ac49936ad2
+run_name: valuable-stag-194
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764637764194
+status: 3
+tags: []
+user_id: ananyaasthana

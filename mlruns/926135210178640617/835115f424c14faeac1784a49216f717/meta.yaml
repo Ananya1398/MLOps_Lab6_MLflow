@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/ananyaasthana/Desktop/Study/MLOps/Labs/Lab%206/mlruns/926135210178640617/835115f424c14faeac1784a49216f717/artifacts
+end_time: 1764638659070
+entry_point_name: ''
+experiment_id: '926135210178640617'
+lifecycle_stage: active
+run_id: 835115f424c14faeac1784a49216f717
+run_name: honorable-fly-847
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764638657013
+status: 3
+tags: []
+user_id: ananyaasthana

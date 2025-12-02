@@ -1,0 +1,10 @@
+artifact_location: file:///Users/ananyaasthana/Desktop/Study/MLOps/Labs/Lab%206/mlruns/926135210178640617/models/m-1b7bd1facbd34223a001f381c575b2a4/artifacts
+creation_timestamp: 1764637764207
+experiment_id: '926135210178640617'
+last_updated_timestamp: 1764637765765
+model_id: m-1b7bd1facbd34223a001f381c575b2a4
+model_type: null
+name: model
+source_run_id: 7267a3ca0ae94d90bfb4a9ac49936ad2
+status: 2
+status_message: null

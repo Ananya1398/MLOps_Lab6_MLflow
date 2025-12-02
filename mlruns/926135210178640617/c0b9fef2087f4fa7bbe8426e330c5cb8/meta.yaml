@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/ananyaasthana/Desktop/Study/MLOps/Labs/Lab%206/mlruns/926135210178640617/c0b9fef2087f4fa7bbe8426e330c5cb8/artifacts
+end_time: 1764637752344
+entry_point_name: ''
+experiment_id: '926135210178640617'
+lifecycle_stage: active
+run_id: c0b9fef2087f4fa7bbe8426e330c5cb8
+run_name: gregarious-flea-5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764637750705
+status: 3
+tags: []
+user_id: ananyaasthana
